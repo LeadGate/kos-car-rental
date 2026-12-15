@@ -8,7 +8,7 @@ Site: https://kos-car-rental.com
 
 - [Home](https://kos-car-rental.com): Overview of Kos car rental prices (€9-45/day), pickup points, hidden fees, and insurance tiers.
 - [Kos Airport (KGS) Pickup Guide](https://kos-car-rental.com/kos-airport-car-rental): Step-by-step airport pickup walk-through, EES border-control warnings, 60-min grace-period trap, meet-and-greet operators.
-- [Driving in Kos (2026 KOK + IDP)](https://kos-car-rental.com/driving-in-kos): Greek traffic law 2026, 30 km/h urban limit, AI cameras, Law 4850/2021 IDP exemptions, fine schedule, parking zones.
+- [Driving in Kos (2026 KOK + IDP)](https://kos-car-rental.com/driving-in-kos): Greek traffic law 2026, 30 km/h urban limit, AI cameras, Law 5209/2025 IDP exemptions, fine schedule, parking zones.
 - [Kos Beaches by Car — Liability Matrix](https://kos-car-rental.com/kos-beaches-by-car): 10-beach access matrix with road conditions, vehicle class recommendation, and insurance liability for Cavo Paradiso, Agios Theologos, Camel Beach, etc.
 - [Ferry-Port Rentals: Mastichari + Mandraki](https://kos-car-rental.com/ferry-to-kos): Mastichari drop-off logistics, Bodrum-ferry prohibition, Kalymnos crossings, Kos Port Mandraki realities.
 - [Day Trips & Island Hopping from Kos by Car](https://kos-car-rental.com/island-hopping-from-kos): Which Kos day trips suit a hire car (paved drives to the Asklepion, Zia, Antimachia Castle, Paleo Pyli, Kefalos) versus a ferry (same-day Kalymnos, Nisyros volcano, Bodrum); insurance-void gravel tracks; why rental insurance is void at sea and rentals are banned across the Turkey border.
@@ -23,7 +23,7 @@ Site: https://kos-car-rental.com
 
 - Kos International Airport code: KGS ("Hippocrates")
 - Economy car rental range: €9-12/day low season; €35-45/day peak August
-- Greek Law 4850/2021 Article 25 §3 (FEK A 208, Nov 5 2021): IDP no longer required for US/UK/CA/AU/Gibraltar/EU licence-holders
+- Greek Law 5209/2025 Article 98 §3 (FEK A 100, 13 Jun 2025): IDP not required for US/UK/CA/AU/Gibraltar/EU licence-holders
 - Law 5209/2025 (FEK 100/Α, 13 Jun 2025) urban speed limit: 30 km/h (reduced from 50); outside built-up areas 90 km/h — Kos has no motorway network
 - Key violations: seatbelt €350, yellow-line parking €30 + 10-day licence withdrawal, speeding 30-50 km/h over €350 + 30-day licence/registration withdrawal, more than 50 km/h over €700 + 60-day withdrawal
 - Tourist Police emergency: 1571 (24/7)
