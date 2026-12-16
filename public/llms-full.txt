@@ -348,13 +348,13 @@ Greek fines are fixed by offence category under Law 5209/2025, and several viola
 | :--- | :--- | :--- |
 | Speeding up to 20 km/h over the limit | €150 | - |
 | Speeding 20-30 km/h over the limit | €150 | 20-day licence withdrawal |
-| Speeding 30-50 km/h over the limit | €350 | 30-day licence & registration withdrawal |
+| Speeding 30-50 km/h over the limit | €350 | 30-day licence withdrawal |
 | Speeding more than 50 km/h over the limit | €700 | 60-day on-the-spot licence withdrawal |
-| Driving without a seatbelt | €350 | 30-day licence & registration withdrawal |
-| Using a mobile phone without hands-free kit | €350 | 30-day licence & registration withdrawal |
+| Driving without a seatbelt | €350 | 30-day licence withdrawal |
+| Using a mobile phone without hands-free kit | €350 | 30-day licence withdrawal |
 | Parking on a yellow line | €30 | 10-day licence withdrawal |
 | Running a red light | €700 | 60-day on-the-spot licence withdrawal |
-| Drunk driving, BAC-dependent (3 tiers) | €350-€1,200 | 30-180 day licence & registration withdrawal; imprisonment above 1.10 g/l |
+| Drunk driving, BAC-dependent (3 tiers) | €350-€1,200 | 30-180 day licence withdrawal; above 1.10 g/l also registration withdrawal and imprisonment |
 
 The table matters for rental customers because companies such as Goldcar, Alma, and Europcar may receive the notice first and then pass the charge to the renter with an added admin fee. The KOK fine structure also makes a strong case for choosing full coverage or FDW where available, because a separate traffic fine does not remove the renter’s duty to pay the authority.
 

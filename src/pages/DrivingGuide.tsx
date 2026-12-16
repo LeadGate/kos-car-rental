@@ -39,7 +39,7 @@ const DrivingGuide = () => {
     "description": "Kos driving rules: UK, US, EU and Australian licences are valid without an IDP under Law 5209/2025 Art. 98 §3; fines follow the 2026 Greek Road Traffic Code.",
     "url": "https://kos-car-rental.com/driving-in-kos",
     "datePublished": "2026-04-22",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-16",
     "publisher": {
       "@type": "Organization",
       "name": "Kos Car Rental",
@@ -98,7 +98,7 @@ const DrivingGuide = () => {
         title="Traffic Fines Schedule in Greece for 2026"
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Greek fines are fixed by offence category under Law 5209/2025, and several violations carry a temporary licence (and sometimes vehicle registration) withdrawal on top of the fine, which is why the exact amount matters for visitors driving between Mandraki, Lambi, Psalidi, and Marmari. The table below summarises the penalties that are most relevant to rental-car users in Kos and the wider Dodecanese.</p>
-          <DataTable headers={["Violation", "Fine (EUR)", "Additional Penalty"]} rows={[["Speeding up to 20 km/h over the limit", "\u20ac150", "-"], ["Speeding 20-30 km/h over the limit", "\u20ac150", "20-day licence withdrawal"], ["Speeding 30-50 km/h over the limit", "\u20ac350", "30-day licence & registration withdrawal"], ["Speeding more than 50 km/h over the limit", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Driving without a seatbelt", "\u20ac350", "30-day licence & registration withdrawal"], ["Using a mobile phone without hands-free kit", "\u20ac350", "30-day licence & registration withdrawal"], ["Parking on a yellow line", "\u20ac30", "10-day licence withdrawal"], ["Running a red light", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Drunk driving, BAC-dependent (3 tiers)", "\u20ac350-\u20ac1,200", "30-180 day licence & registration withdrawal; imprisonment above 1.10 g/l"]]} />
+          <DataTable headers={["Violation", "Fine (EUR)", "Additional Penalty"]} rows={[["Speeding up to 20 km/h over the limit", "\u20ac150", "-"], ["Speeding 20-30 km/h over the limit", "\u20ac150", "20-day licence withdrawal"], ["Speeding 30-50 km/h over the limit", "\u20ac350", "30-day licence withdrawal"], ["Speeding more than 50 km/h over the limit", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Driving without a seatbelt", "\u20ac350", "30-day licence withdrawal"], ["Using a mobile phone without hands-free kit", "\u20ac350", "30-day licence withdrawal"], ["Parking on a yellow line", "\u20ac30", "10-day licence withdrawal"], ["Running a red light", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Drunk driving, BAC-dependent (3 tiers)", "\u20ac350-\u20ac1,200", "30-180 day licence withdrawal; above 1.10 g/l also registration withdrawal and imprisonment"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">The table matters for rental customers because companies such as Goldcar, Alma, and Europcar may receive the notice first and then pass the charge to the renter with an added admin fee. The KOK fine structure also makes a strong case for choosing full coverage or FDW where available, because a separate traffic fine does not remove the renter’s duty to pay the authority.</p>
       </Section>
 
