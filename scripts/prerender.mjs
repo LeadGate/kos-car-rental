@@ -53,7 +53,7 @@ const ACRONYMS = new Set(['faq', 'seo', 'geo', 'api', 'gps', 'atv', 'suv', 'id',
 // as="image"> for each route's hero so it is fetched in parallel with the bundle.
 // HERO_BY_SLUG is injected per-site by boss_routes_rollout.py from each page's hero image.
 const HERO_BY_SLUG = {
-  "/": "/1.webp",
+  "/": "/hero-kastri.webp",
   "/kos-airport-car-rental": "/3.webp",
   "/driving-in-kos": "/4.webp",
   "/kos-beaches-by-car": "/5.webp",
@@ -65,6 +65,8 @@ function resolveHero(slug) {
   return HERO_BY_SLUG[slug.replace(/\/$/, '') || '/'] || null;
 }
 function preloadLink(href) {
+  if (href.startsWith('/hero-')) return [['-mobile.webp', '(max-width: 768px)'], ['.webp', '(min-width: 769px)']]
+    .map(([s, m]) => `    <link rel="preload" as="image" href="${href.replace(/\.webp$/, s)}" media="${m}" type="image/webp" fetchpriority="high" />`).join('\n');
   const ext = href.split('?')[0].split('.').pop().toLowerCase();
   const type = ext === 'webp' ? 'image/webp' : /jpe?g/.test(ext) ? 'image/jpeg' : 'image/png';
   return `    <link rel="preload" as="image" href="${href}" type="${type}" fetchpriority="high" />`;

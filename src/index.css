@@ -75,6 +75,16 @@
     background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.45));
   }
 
+  /* Hero-фото (17.12.2026): темнее под текстом, светло по краям — снимок виден */
+  .hero-overlay-photo {
+    background: rgba(8, 14, 26, 0.5);
+  }
+  @media (min-width: 769px) {
+    .hero-overlay-photo {
+      background: radial-gradient(ellipse 54% 110% at 50% 50%, rgba(8, 14, 26, 0.58) 0%, rgba(8, 14, 26, 0.5) 55%, rgba(8, 14, 26, 0.06) 100%);
+    }
+  }
+
   /* Hero text — white with shadow for readability over photo backgrounds */
   .hero-text {
     color: #fff;

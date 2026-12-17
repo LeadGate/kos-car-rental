@@ -19,7 +19,11 @@ const HeroDiagonal = ({
 }: HeroDiagonalProps) => {
   return (
     <section className="relative py-16 md:py-24 overflow-hidden">
-      <img
+      <picture>
+        {backgroundImage.startsWith("/hero-") && (
+          <source media="(max-width: 768px)" srcSet={backgroundImage.replace(/\.webp$/, "-mobile.webp")} />
+        )}
+        <img
         src={backgroundImage}
         alt={backgroundAlt || ""}
         width={1600}
@@ -29,7 +33,8 @@ const HeroDiagonal = ({
         decoding="async"
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 hero-overlay" />
+      </picture>
+      <div className={`absolute inset-0 ${backgroundImage.startsWith("/hero-") ? "hero-overlay-photo" : "hero-overlay"}`} />
       <div className="container max-w-4xl text-center relative z-10">
         <h1 className="text-3xl md:text-5xl font-bold hero-text mb-6">
           {title}
