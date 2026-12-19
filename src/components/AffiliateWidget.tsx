@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { keepLocalrentCity } from "../lib/localrentCity";
 import { Search } from "lucide-react";
 
 // Mobile-resilience pattern (memory: feedback_widget_mobile_resilience.md, 2026-05-08)
@@ -35,6 +36,7 @@ const AffiliateWidget = () => {
       script.charset = "utf-8";
       script.onerror = () => setScriptFailed(true);
       containerRef.current.appendChild(script);
+      keepLocalrentCity(containerRef.current, WIDGET_DATA);
       window.setTimeout(() => {
         if (!containerRef.current) return;
         // The Localrent widget renders inside the open shadow root of <mrc-widget>;
