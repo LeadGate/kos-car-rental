@@ -40,7 +40,7 @@ const AirportPage = () => {
     "description": "Landing at **Kos International Airport (KGS)**, also called **Ippokratis (Hippocrates)**, usually means a fast pickup if your booking matches the flight",
     "url": "https://kos-car-rental.com/kos-airport-car-rental",
     "datePublished": "2026-04-22",
-    "dateModified": "2026-04-22",
+    "dateModified": "2027-01-01",
     "publisher": {
       "@type": "Organization",
       "name": "Kos Car Rental",
@@ -120,7 +120,7 @@ const AirportPage = () => {
           <p className="text-gray-700 mb-4 leading-relaxed">These names are often seen in airport comparison searches or local booking flows, and the pickup model may vary from terminal desk to off-site shuttle depending on the specific reservation.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> A shuttle bus booking can be cheap up front but still cost more in time, because a second queue at the depot can add <strong>15-25 minutes</strong> after you leave the terminal.</p></WarningBox>
           <h3 className="text-xl font-bold mt-6 mb-3">KGS Desk Location Matrix</h3>
-          <DataTable headers={["Provider type", "Example companies", "Pickup point", "Time impact"]} rows={[["In-terminal", "Hertz, Europcar, Enterprise, Sixt", "Arrivals hall", "Lowest"], ["Meet-and-greet", "Autoway Kos, Costas Car Rental, Geo Rent A Car", "Terminal exit", "Low"], ["Shuttle-only", "Exer, Eco Rentals, Rentacar-Kos", "Off-site depot", "Highest"]]} />
+          <DataTable headers={["Provider type", "Example companies", "Pickup point", "Time impact"]} rows={[["In-terminal", "Hertz, Europcar, Enterprise, Sixt, Avis, Budget, Avance, Rentacar-Kos", "Arrivals hall", "Lowest"], ["Meet-and-greet", "Autoway Kos, Costas Car Rental, Geo Rent A Car", "Terminal exit", "Low"], ["Outside the terminal", "Exer, Eco Rentals", "Exer office about 100 m outside; Eco Rentals delivers for an extra fee", "Low to medium"]]} />
       </Section>
 
       <ImageDivider image="/2.webp" alt="Kos car rental" />
@@ -189,7 +189,7 @@ const AirportPage = () => {
         alt
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Once the keys are in hand, <strong>Kos</strong> is small enough that most major resorts are reachable in under an hour, and the road network is usually easy to follow. For route planning, many visitors also use <a href="/driving-in-kos/" className="text-primary underline hover:text-accent">driving in Kos</a> for speed limits, parking, and road-condition notes, and a day trip to the <a href="/ferry-to-kos/" className="text-primary underline hover:text-accent">Mastichari port for the Kalymnos ferry</a> is practical if you want to combine car hire with island-hopping.</p>
-          <DataTable headers={["Destination", "Approx. distance from KGS", "Typical drive time", "Benchmark taxi fare"]} rows={[["Kardamena", "7 km", "10 min", "~\u20ac25"], ["Mastichari", "8 km", "10-12 min", "~\u20ac20"], ["Antimachia", "11 km", "12-15 min", "~\u20ac22"], ["Marmari", "13 km", "14 min", "~\u20ac28"], ["Tigaki", "16 km", "19 min", "~\u20ac30"], ["Kefalos", "17 km", "20 min", "~\u20ac35"], ["Lambi", "22 km", "25 min", "~\u20ac40"], ["Kos Town", "23 km", "30-35 min", "~\u20ac45"], ["Psalidi", "27 km", "35 min", "~\u20ac50"], ["Zia", "28 km", "35-40 min", "~\u20ac45"], ["Agios Stefanos", "38 km", "45-50 min", "~\u20ac60"], ["Paradise Beach", "44 km", "55 min", "~\u20ac65"]]} />
+          <DataTable headers={["Destination", "Approx. distance from KGS", "Typical drive time", "Benchmark taxi fare"]} rows={[["Kardamena", "7 km", "10 min", "~\u20ac25"], ["Mastichari", "8 km", "10-12 min", "~\u20ac20"], ["Antimachia", "~2 km", "~5 min", "under ~\u20ac17 (estimate)"], ["Marmari", "13 km", "14 min", "~\u20ac28"], ["Tigaki", "16 km", "19 min", "~\u20ac30"], ["Kefalos", "17 km", "20 min", "~\u20ac27-33"], ["Lambi", "25 km", "35 min", "~\u20ac40"], ["Kos Town", "23 km", "30-35 min", "~\u20ac45"], ["Psalidi", "27 km", "35 min", "~\u20ac50"], ["Zia", "19 km", "25-30 min", "~\u20ac30-40 (estimate)"], ["Agios Stefanos", "14 km", "20-25 min", "~\u20ac23-30 (estimate)"], ["Paradise Beach", "12 km", "20 min", "~\u20ac20-28 (estimate)"]]} />
           <InfoBox><p>💡 <strong>Tip:</strong> If your hotel is in <strong>Kos Town</strong>, <strong>Lambi</strong>, or <strong>Psalidi</strong>, a car from KGS is usually faster and more flexible than waiting for a second transfer, especially when you want to stop at the <strong>Asklepieion</strong> or the <strong>Alikes salt lake</strong> on the way.</p></InfoBox>
       </Section>
 

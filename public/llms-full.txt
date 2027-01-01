@@ -177,9 +177,9 @@ The most practical way to choose a Kos airport rental is to check whether the pr
 
 | Provider type | Example companies | Pickup point | Time impact |
 | :--- | :--- | :--- | :--- |
-| In-terminal | Hertz, Europcar, Enterprise, Sixt | Arrivals hall | Lowest |
+| In-terminal | Hertz, Europcar, Enterprise, Sixt, Avis, Budget, Avance, Rentacar-Kos | Arrivals hall | Lowest |
 | Meet-and-greet | Autoway Kos, Costas Car Rental, Geo Rent A Car | Terminal exit | Low |
-| Shuttle-only | Exer, Eco Rentals, Rentacar-Kos | Off-site depot | Highest |
+| Outside the terminal | Exer, Eco Rentals | Exer office about 100 m outside; Eco Rentals delivers for an extra fee | Low to medium |
 
 ## Flight Delays, Grace Periods, and Cancellation Risk
 
@@ -248,16 +248,16 @@ Once the keys are in hand, **Kos** is small enough that most major resorts are r
 | :--- | :--- | :--- | :--- |
 | Kardamena | 7 km | 10 min | ~€25 |
 | Mastichari | 8 km | 10-12 min | ~€20 |
-| Antimachia | 11 km | 12-15 min | ~€22 |
+| Antimachia | ~2 km | ~5 min | under ~€17 (estimate) |
 | Marmari | 13 km | 14 min | ~€28 |
 | Tigaki | 16 km | 19 min | ~€30 |
-| Kefalos | 17 km | 20 min | ~€35 |
-| Lambi | 22 km | 25 min | ~€40 |
+| Kefalos | 17 km | 20 min | ~€27-33 |
+| Lambi | 25 km | 35 min | ~€40 |
 | Kos Town | 23 km | 30-35 min | ~€45 |
 | Psalidi | 27 km | 35 min | ~€50 |
-| Zia | 28 km | 35-40 min | ~€45 |
-| Agios Stefanos | 38 km | 45-50 min | ~€60 |
-| Paradise Beach | 44 km | 55 min | ~€65 |
+| Zia | 19 km | 25-30 min | ~€30-40 (estimate) |
+| Agios Stefanos | 14 km | 20-25 min | ~€23-30 (estimate) |
+| Paradise Beach | 12 km | 20 min | ~€20-28 (estimate) |
 
 > 💡 **Tip:** If your hotel is in **Kos Town**, **Lambi**, or **Psalidi**, a car from KGS is usually faster and more flexible than waiting for a second transfer, especially when you want to stop at the **Asklepieion** or the **Alikes salt lake** on the way.
 
@@ -432,14 +432,14 @@ Use this matrix to match each beach with the right car class, because rental ris
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Cavo Paradiso** | Kefalos / southwest Kos | about 26 km | Final 7 km is a steep, rocky, single-lane dirt track along cliffs. | 4x4 / Jeep / ATV only | **EXTREME**: many rental contracts exclude off-road use, and GPS tracking can show route breaches. | Unofficial, limited cliff-edge pull-off. |
 | **Agios Theologos** | Kefalos / west coast | about 23 km | Paved to Kefalos, then 1.5–7 km of heavily potholed dirt track. | 4x4 or high-clearance SUV | **HIGH**: CDW and FDW exclusions often apply once asphalt ends. | Small gravel pull-off near the chapel and taverna. |
-| **Camel Beach** | Kefalos | 16 km | Fully paved, but the final descent is very steep. | Economy / compact | **LOW**: road is asphalt, but parking at the top avoids stress. | Small bottom car park; easier top parking. |
+| **Camel Beach** | Kefalos | about 13 km | Fully paved, but the final descent is very steep. | Economy / compact | **LOW**: road is asphalt, but parking at the top avoids stress. | Small bottom car park; easier top parking. |
 | **Therma Beach** | Psalidi / south-east Kos | 38 km | Fully paved road to the car park. | Economy / compact | **NONE on-road**: the risk is the downhill footpath, not the road. | Large free car park at the road end. |
 | **Limnionas Beach** | Kefalos west side | 18 km | Fully paved road to the harbour. | Economy / compact | **NONE**: standard asphalt access. | Free parking beside the taverna. |
-| **Agios Stefanos** | Kefalos | 15 km | Fully paved access from the main road. | Economy / compact | **NONE**: main road access only. | Free parking near the basilica ruins. |
+| **Agios Stefanos** | Kefalos | about 14 km | Fully paved access from the main road. | Economy / compact | **NONE**: main road access only. | Free parking near the basilica ruins. |
 | **Exotic Beach** | Kefalos | 16 km | Fully paved access with a packed-dirt parking area. | Economy / compact | **VERY LOW**: dirt parking can scratch paint. | Large dirt lot. |
-| **Paradise Beach** | Kefalos | 15 km | Full asphalt road with clear signage. | Economy / compact | **NONE**: paved access and standard beach parking. | Paid parking, about €3–€5 per day. |
+| **Paradise Beach** | Kefalos | about 12 km | Full asphalt road with clear signage. | Economy / compact | **NONE**: paved access and standard beach parking. | Paid parking, about €3–€5 per day. |
 | **Lambi Beach** | Kos Town / north-west | 25 km | Urban paved roads. | Economy / compact | **NONE**: the risk is traffic, cyclists, and pedestrians. | Limited street parking; use Kos Town lots. |
-| **Magic Beach** | Kefalos / west coast | 14 km | Fully paved from the main road. | Economy / compact | **NONE**: asphalt access. | Free lot behind the dunes. |
+| **Magic Beach** | Kefalos / west coast | about 10 km | Fully paved from the main road. | Economy / compact | **NONE**: asphalt access. | Free lot behind the dunes. |
 
 > 💡 **Tip:** If your plan includes only Camel Beach, Paradise Beach, Lambi Beach, or Therma Beach, a Fiat Panda, Hyundai i10, Toyota Aygo, Kia Picanto, Citroen C1, Opel Corsa, or Renault Clio is usually enough for the road surface.
 
