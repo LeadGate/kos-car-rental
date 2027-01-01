@@ -39,7 +39,7 @@ const DrivingGuide = () => {
     "description": "Kos driving rules: UK, US, EU and Australian licences are valid without an IDP under Law 5209/2025 Art. 98 §3; fines follow the 2026 Greek Road Traffic Code.",
     "url": "https://kos-car-rental.com/driving-in-kos",
     "datePublished": "2026-04-22",
-    "dateModified": "2026-12-16",
+    "dateModified": "2027-01-02",
     "publisher": {
       "@type": "Organization",
       "name": "Kos Car Rental",
@@ -98,7 +98,7 @@ const DrivingGuide = () => {
         title="Traffic Fines Schedule in Greece for 2026"
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Greek fines are fixed by offence category under Law 5209/2025, and several violations carry a temporary licence (and sometimes vehicle registration) withdrawal on top of the fine, which is why the exact amount matters for visitors driving between Mandraki, Lambi, Psalidi, and Marmari. The table below summarises the penalties that are most relevant to rental-car users in Kos and the wider Dodecanese.</p>
-          <DataTable headers={["Violation", "Fine (EUR)", "Additional Penalty"]} rows={[["Speeding up to 20 km/h over the limit", "\u20ac150", "-"], ["Speeding 20-30 km/h over the limit", "\u20ac150", "20-day licence withdrawal"], ["Speeding 30-50 km/h over the limit", "\u20ac350", "30-day licence withdrawal"], ["Speeding more than 50 km/h over the limit", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Driving without a seatbelt", "\u20ac350", "30-day licence withdrawal"], ["Using a mobile phone without hands-free kit", "\u20ac350", "30-day licence withdrawal"], ["Parking on a yellow line", "\u20ac30", "10-day licence withdrawal"], ["Running a red light", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Drunk driving, BAC-dependent (3 tiers)", "\u20ac350-\u20ac1,200", "30-180 day licence withdrawal; above 1.10 g/l also registration withdrawal and imprisonment"]]} />
+          <DataTable headers={["Violation", "Fine (EUR)", "Additional Penalty"]} rows={[["Speeding up to 20 km/h over the limit", "\u20ac150", "-"], ["Speeding 20-30 km/h over the limit", "\u20ac150", "20-day licence withdrawal"], ["Speeding 30-50 km/h over the limit", "\u20ac350", "30-day licence withdrawal"], ["Speeding more than 50 km/h over the limit", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Driving without a seatbelt", "\u20ac350", "30-day licence withdrawal"], ["Using a mobile phone without hands-free kit", "\u20ac350", "30-day licence withdrawal"], ["Parking on a yellow line", "\u20ac60", "No licence withdrawal since 22 December 2026"], ["Running a red light", "\u20ac700", "60-day on-the-spot licence withdrawal"], ["Drunk driving, BAC-dependent (3 tiers)", "\u20ac350-\u20ac1,200", "30-180 day licence withdrawal; above 1.10 g/l also registration withdrawal and imprisonment"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">The table matters for rental customers because companies such as Goldcar, Alma, and Europcar may receive the notice first and then pass the charge to the renter with an added admin fee. The KOK fine structure also makes a strong case for choosing full coverage or FDW where available, because a separate traffic fine does not remove the renter’s duty to pay the authority.</p>
       </Section>
 
@@ -118,9 +118,9 @@ const DrivingGuide = () => {
         icon={<Shield className="w-6 h-6" />}
         title="Kos Town Parking Zones and the Mandraki Harbour Rules"
       >
-          <InfoBox><p>Kos Town uses colour-coded parking zones, and the system is the simplest way to avoid a €30 fine plus a 10-day licence withdrawal while visiting the port, shopping streets, or the beachfront near Lambi and Psalidi. Blue lines mean paid parking, white lines mean free spaces, and yellow lines mean no parking because they are reserved for loading, taxis, or emergency access.</p></InfoBox>
+          <InfoBox><p>Kos Town uses colour-coded parking zones, and the system is the simplest way to avoid a €60 fine while visiting the port, shopping streets, or the beachfront near Lambi and Psalidi. Blue lines mean paid parking, white lines mean free spaces, and yellow lines mean no parking because they are reserved for loading, taxis, or emergency access.</p></InfoBox>
           <p className="text-gray-700 mb-4 leading-relaxed">Mandraki Harbour and the fenced Kos Port area are especially sensitive, because the Port Authority can fine or tow cars parked without a valid ferry departure. A parking ticket is usually a pink slip under the wiper, and the official payment route is the Municipality of Kos cashier’s office or any Hellenic Post (ELTA) branch within eight months of notification.</p>
-          <DataTable headers={["Zone", "Rule", "Typical Cost / Penalty"]} rows={[["Blue lines", "Paid parking", "\u20ac1-\u20ac2 per hour"], ["White lines", "Free parking", "Usually limited and quickly occupied"], ["Yellow lines", "No parking", "\u20ac30 fine + 10-day licence withdrawal"], ["Port fenced area", "No unauthorised parking", "Fine or towing"]]} />
+          <DataTable headers={["Zone", "Rule", "Typical Cost / Penalty"]} rows={[["Blue lines", "Paid parking", "\u20ac1-\u20ac2 per hour"], ["White lines", "Free parking", "Usually limited and quickly occupied"], ["Yellow lines", "No parking", "\u20ac60 fine, no licence withdrawal"], ["Port fenced area", "No unauthorised parking", "Fine or towing"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">For drivers visiting Kos Town from Agios Stefanos, Alikes salt lake, or the airport road, a short walk from legal parking is usually cheaper than risking a ticket near the waterfront. If you are collecting a rental from AutoBank or IdealRentals, ask whether the car includes a local parking guide or app recommendation for central Kos.</p>
       </Section>
 

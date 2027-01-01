@@ -352,7 +352,7 @@ Greek fines are fixed by offence category under Law 5209/2025, and several viola
 | Speeding more than 50 km/h over the limit | €700 | 60-day on-the-spot licence withdrawal |
 | Driving without a seatbelt | €350 | 30-day licence withdrawal |
 | Using a mobile phone without hands-free kit | €350 | 30-day licence withdrawal |
-| Parking on a yellow line | €30 | 10-day licence withdrawal |
+| Parking on a yellow line | €60 | No licence withdrawal since 22 December 2026 |
 | Running a red light | €700 | 60-day on-the-spot licence withdrawal |
 | Drunk driving, BAC-dependent (3 tiers) | €350-€1,200 | 30-180 day licence withdrawal; above 1.10 g/l also registration withdrawal and imprisonment |
 
@@ -368,7 +368,7 @@ Police breathalyser checks are common on weekend nights, especially on the roads
 
 ## Kos Town Parking Zones and the Mandraki Harbour Rules
 
-Kos Town uses colour-coded parking zones, and the system is the simplest way to avoid a €30 fine plus a 10-day licence withdrawal while visiting the port, shopping streets, or the beachfront near Lambi and Psalidi. Blue lines mean paid parking, white lines mean free spaces, and yellow lines mean no parking because they are reserved for loading, taxis, or emergency access.
+Kos Town uses colour-coded parking zones, and the system is the simplest way to avoid a €60 fine while visiting the port, shopping streets, or the beachfront near Lambi and Psalidi. Blue lines mean paid parking, white lines mean free spaces, and yellow lines mean no parking because they are reserved for loading, taxis, or emergency access.
 
 Mandraki Harbour and the fenced Kos Port area are especially sensitive, because the Port Authority can fine or tow cars parked without a valid ferry departure. A parking ticket is usually a pink slip under the wiper, and the official payment route is the Municipality of Kos cashier’s office or any Hellenic Post (ELTA) branch within eight months of notification.
 
@@ -376,7 +376,7 @@ Mandraki Harbour and the fenced Kos Port area are especially sensitive, because 
 | :--- | :--- | :--- |
 | Blue lines | Paid parking | €1-€2 per hour |
 | White lines | Free parking | Usually limited and quickly occupied |
-| Yellow lines | No parking | €30 fine + 10-day licence withdrawal |
+| Yellow lines | No parking | €60 fine, no licence withdrawal |
 | Port fenced area | No unauthorised parking | Fine or towing |
 
 For drivers visiting Kos Town from Agios Stefanos, Alikes salt lake, or the airport road, a short walk from legal parking is usually cheaper than risking a ticket near the waterfront. If you are collecting a rental from AutoBank or IdealRentals, ask whether the car includes a local parking guide or app recommendation for central Kos.
@@ -643,7 +643,7 @@ The same warning applies to other rough-access beaches around Agios Theologos, C
 
 ## What are the parking fines in Kos Town?
 
-Kos Town parking fines follow the national road code, Law 5209/2025: stopping on a yellow edge line or double parking costs €30 plus a 10-day licence withdrawal, leaving too little room for traffic costs €30, and parking on a pavement or square costs €150 plus a 20-day withdrawal. The ticket is payable within eight months of notification, at ELTA or the municipality cashier using OTA CODE 5433. Blue-zone parking in central Kos Town usually costs €1-2 per hour, while white-zone parking is free but scarce in July and August after about 9:00 AM. The police and municipal wardens focus on the busiest streets near the harbour, Eleftherias Square, and the old town pedestrian area.
+Kos Town parking fines follow the national road code, Law 5209/2025, as amended by Law 5370/2026: since 22 December 2026, stopping on a yellow edge line, double parking or leaving too little room for traffic costs €60 with no licence withdrawal, while parking on a pavement or square costs €150 plus a 20-day withdrawal. The ticket is payable within eight months of notification, at ELTA or the municipality cashier using OTA CODE 5433. Blue-zone parking in central Kos Town usually costs €1-2 per hour, while white-zone parking is free but scarce in July and August after about 9:00 AM. The police and municipal wardens focus on the busiest streets near the harbour, Eleftherias Square, and the old town pedestrian area.
 
 Kos drivers who visit Mandraki, the harbour district, or the central market should budget for parking rather than assuming a free space will be available. This rule is especially important for visitors staying in Lambi, Psalidi, or near Alikes salt lake, because day-trippers fill the central streets quickly during summer.
 
